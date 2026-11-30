@@ -21,7 +21,7 @@ export const PAID: Record<string, PaidEndpoint> = {
   'comet.create': { hint: 'billed per scheduled run (~$0.50, +$1.00/run with --data-intelligence)' },
   'satellite.creator': { hint: '$0.50 per creator (starts a scrape job)' },
   'satellite.batch': { hint: '$0.50 per creator' },
-  'satellite.video-outlier': { hint: '$0.50 (starts a video-outlier job)' },
+  'satellite.video-outlier': { hint: '$0.10 (starts a video-outlier job)' },
   'sounds.trending': { hint: '$0.25' },
   'sounds.search': { hint: '$0.10' },
   'sounds.by-creator': { hint: '$0.25' },
